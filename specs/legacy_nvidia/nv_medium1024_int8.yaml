@@ -1,0 +1,43 @@
+---
+ name: "nv_medium1024"
+ dtype: "int8"
+ cbuf:
+  banks: 16
+  bank-depth: 512
+ cmac:
+  batch-size: 1
+  atomic-c: 32
+  atomic-k: 32
+ cacc:
+  bitwidth: 34
+  banks: 16
+  bank-depth: 128
+ sdp:
+  lut:
+   en: True
+  bs:
+   en: True
+   thpt: 8
+  bn:
+   en: True
+   thpt: 8
+  ew:
+   en: True
+   thpt: 2
+ pdp:
+  en: True
+  thpt: 4
+ cdp:
+  en: True
+  thpt: 4
+ bdma:
+  en: False
+ rubik:
+  en: False
+ primary-dbb:
+  wordsize: 64
+  latency: 50
+ secondary-dbb:
+  en: False
+  wordsize: 0
+  latency: 0

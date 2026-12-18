@@ -1,0 +1,32 @@
+
+name: "small64_int8"
+dat-type: "int8"
+wt-type: "int8"
+cbuf:
+  datbuf:
+    num-banks: 16
+    bank-depth: 512
+    wordsize: 64
+  wtbuf:
+    num-banks: 16
+    bank-depth: 512
+    wordsize: 64
+cmac:
+  batch-size: 1
+  atomic-c: 8
+  atomic-k: 8
+  mac-pipelined: False
+cacc:
+  extra-bits: 18
+  num-banks: 1
+  bank-depth: 16
+  wordsize: 272
+sdp:
+  num-stages: 2
+  alu-pipelined: False
+axi-dbb:
+  wordsize: 512
+  latency: 1200
+inject:
+  datapath: True
+  ctrlpath: True

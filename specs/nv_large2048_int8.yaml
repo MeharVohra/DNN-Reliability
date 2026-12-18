@@ -1,0 +1,32 @@
+
+name: "large2048_int8"
+dat-type: "int8"
+wt-type: "int8"
+cbuf:
+  datbuf:
+    num-banks: 8
+    bank-depth: 512
+    wordsize: 512
+  wtbuf:
+    num-banks: 8
+    bank-depth: 512
+    wordsize: 512
+cmac:
+  batch-size: 1
+  atomic-c: 64
+  atomic-k: 32
+  mac-pipelined: False
+cacc:
+  extra-bits: 12
+  num-banks: 1
+  bank-depth: 64
+  wordsize: 1088
+sdp:
+  num-stages: 3
+  alu-pipelined: False
+axi-dbb:
+  wordsize: 512
+  latency: 1200
+inject:
+  datapath: True
+  ctrlpath: True

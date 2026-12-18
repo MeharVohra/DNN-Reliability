@@ -1,0 +1,45 @@
+---
+ name: "nv_large"
+ dtype: "int8"
+ cbuf:
+  banks: 16
+  #bank-depth: 256
+  bank-depth: 1024
+ cmac:
+  batch-size: 32
+  atomic-c: 64
+  atomic-k: 32
+ cacc:
+  bitwidth: 34
+  banks: 8
+  bank-depth: 128
+ sdp:
+  lut:
+   en: True
+   thpr: 32
+  bs:
+   en: True
+   thpt: 32
+  bn:
+   en: True
+   thpt: 32
+  ew:
+   en: False
+   thpt: 32
+ pdp:
+  en: True
+  thpt: 8
+ cdp:
+  en: True
+  thpt: 8
+ bdma:
+  en: True
+ rubik:
+  en: True
+ primary-dbb:
+  wordsize: 512
+  latency: 1200
+ secondary-dbb:
+  en: False
+  wordsize: 512
+  latency: 128

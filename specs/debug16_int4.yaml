@@ -1,0 +1,34 @@
+
+name: "debug16"
+dat-type: "int4"
+wt-type: "int4"
+truncate: False
+sim-timeout: 0
+inject:
+  datapath: True
+  ctrlpath: False
+cbuf:
+  datbuf:
+    num-banks: 16
+    bank-depth: 1024
+    wordsize: 32
+  wtbuf:
+    num-banks: 64
+    bank-depth: 1024
+    wordsize: 32
+cmac:
+  batch-size: 6
+  atomic-c: 4
+  atomic-k: 4
+  mac-pipelined: True
+cacc:
+  extra-bits: 6
+  num-banks: 64
+  bank-depth: 1024
+  wordsize: 136
+sdp:
+  num-stages: 2
+  alu-pipelined: True
+axi-dbb:
+  wordsize: 512
+  latency: 1200

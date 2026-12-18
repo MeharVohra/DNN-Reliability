@@ -1,0 +1,43 @@
+bdma:
+  en: true
+cacc:
+  bank-depth: 128
+  banks: 8
+  bitwidth: 16
+cbuf:
+  bank-depth: 256
+  banks: 16
+cdp:
+  en: true
+  thpt: 8
+cmac:
+  atomic-c: 64
+  atomic-k: 32
+  batch-size: 32
+dtype: fp16
+name: nv_large
+pdp:
+  en: true
+  thpt: 8
+primary-dbb:
+  latency: 1200
+  wordsize: 512
+rubik:
+  en: true
+sdp:
+  bn:
+    en: true
+    thpt: 16
+  bs:
+    en: true
+    thpt: 16
+  ew:
+    en: false
+    thpt: 4
+  lut:
+    en: true
+    thpr: 1
+secondary-dbb:
+  en: false
+  latency: 128
+  wordsize: 512

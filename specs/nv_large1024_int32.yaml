@@ -1,0 +1,38 @@
+axi-dbb:
+  latency: 1200
+  wordsize: 512
+cacc:
+  bank-depth: 16384
+  bitwidth: 64
+  num-banks: 1
+  wordsize: 0
+cbuf:
+  datbuf:
+    bank-depth: 16384
+    num-banks: 1
+    wordsize: 0
+  wtbuf:
+    bank-depth: 16384
+    num-banks: 1
+    wordsize: 0
+cmac:
+  atomic-c: 32
+  atomic-k: 32
+  batch-size: 1
+  mac-pipelined: false
+dat-type: int32
+host-system:
+  datmem-size: 268435456
+  outmem-size: 268435456
+  sdpmem-size: 8388608
+  wtmem-size: 603979776
+inject:
+  ctrlpath: true
+  datapath: true
+name: nv_32x32_b1_dat-2097152_wt-262144_int32
+sdp:
+  alu-pipelined: false
+  num-stages: 1
+sim-timeout: 0
+truncate: false
+wt-type: int32
