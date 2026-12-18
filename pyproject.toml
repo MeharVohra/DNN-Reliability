@@ -1,0 +1,21 @@
+[project]
+name = "pynvdla"
+version = "0.3"
+authors = [
+    { name="Alessandro Veronesi", email="veronesi@ihp-microelectronics.com" },
+]
+description= "EMBER-based NVDLA simulator"
+readme = "README.md"
+requires-python = ">=3.8"
+
+[build-system]
+requires = [
+    "scikit-build-core",
+    "numpy >= 1.20.0"
+]
+build-backend = "scikit_build_core.build"
+
+[tool.scikit-build]
+cmake.verbose = true
+logging.level = "INFO"
+cmake.build-type = "Release"
